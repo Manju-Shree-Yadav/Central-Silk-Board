@@ -1,0 +1,22 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & outputs
+output_images/
+batch_output/
+*.csv
+*.xlsx
+*.png
+*.jpg
+
+# ML models
+*.pt
+*.onnx
+*.h5
+model_yolo/
+silk_defect_yolov8/
+silk_defect_yolov8s/
+
+# OS
+.DS_Store
+Thumbs.db
